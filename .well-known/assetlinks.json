@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "tz.sokopapo.app",
+      "sha256_cert_fingerprints": [
+        "63:5C:1F:C0:73:88:DF:91:4F:9D:5E:1F:BB:DD:9C:BE:DB:B2:54:E6:10:E4:28:34:BA:7B:80:CC:77:CA:9A:69",
+        "BB:78:CC:EA:B9:0C:09:89:D7:A7:B5:D9:20:13:9F:70:DA:14:32:E5:D6:27:24:2A:E8:0F:37:16:5A:61:A9:43"
+      ]
+    }
+  }
+]
